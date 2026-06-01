@@ -54,6 +54,4 @@ python Re_Engine.py
 * Implement smarter recommendation logic
 * Build a graphical interface
 
-## Author
 
-Created by Rekik Samson
